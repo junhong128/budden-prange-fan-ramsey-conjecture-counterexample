@@ -1,0 +1,1 @@
+Red 8-cliques 29 intersection sizes [0, 2, 3, 4]
